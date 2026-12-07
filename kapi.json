@@ -1,12 +1,12 @@
 {
-    "version": "1.4.2-beta.1",
+    "version": "1.5.0-beta.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/slouowzee/KAPI/releases/download/v1.4.2-beta.1/KAPI_windows_amd64.zip",
+            "url": "https://github.com/slouowzee/KAPI/releases/download/v1.5.0-beta.1/KAPI_windows_amd64.zip",
             "bin": [
                 "kapi.exe"
             ],
-            "hash": "3694e38ae28a4a71946efe4f9eded51ab06cac00212eaba86c8ee763daa220fd"
+            "hash": "708271b4ea64b4e6bb175638097ecd544ba77d5f4319696a9c223a15544c7162"
         }
     },
     "homepage": "https://github.com/slouowzee/kapi",
